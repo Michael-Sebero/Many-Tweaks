@@ -1,0 +1,65 @@
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '2.0.3'
+}
+
+def coremodClass = 'com.michaelsebero.manytweaks.core.ManyTweaksPlugin'
+
+version = mod_version
+group = 'com.michaelsebero.manytweaks'
+
+base {
+    archivesName = 'many-tweaks'
+}
+
+java {
+    // Java 8 bytecode runs on both Forge 1.12.2 and Cleanroom (Java 21+).
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(8)
+    }
+    withSourcesJar()
+}
+
+minecraft {
+    mcVersion = '1.12.2'
+    mcpMappingChannel = 'stable'
+    mcpMappingVersion = '39'
+    username = 'Developer'
+
+    injectedTags.put('VERSION', project.version)
+}
+
+// Dev runs have no jar manifest to name the coremod. runObfClient and runObfServer read it from the jar.
+['runClient', 'runServer'].each { run ->
+    tasks.named(run) {
+        jvmArgs "-Dfml.coreMods.load=${coremodClass}"
+    }
+}
+
+tasks.named('injectTags') {
+    outputClassName = 'com.michaelsebero.manytweaks.Tags'
+}
+
+repositories {
+    mavenCentral()
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('mcmod.info') {
+        expand 'version': project.version
+    }
+}
+
+jar {
+    manifest {
+        attributes(
+            'FMLCorePlugin': coremodClass,
+            'FMLCorePluginContainsFMLMod': 'true'
+        )
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

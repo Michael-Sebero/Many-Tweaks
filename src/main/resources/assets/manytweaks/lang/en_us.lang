@@ -1,0 +1,17 @@
+manytweaks.screenshot.failure=Couldn't save the screenshot as WebP (%s), saved it as PNG instead: %s
+item.manytweaks.colored_slimeball.white.name=White Slimeball
+item.manytweaks.colored_slimeball.orange.name=Orange Slimeball
+item.manytweaks.colored_slimeball.magenta.name=Magenta Slimeball
+item.manytweaks.colored_slimeball.light_blue.name=Light Blue Slimeball
+item.manytweaks.colored_slimeball.yellow.name=Yellow Slimeball
+item.manytweaks.colored_slimeball.lime.name=Lime Slimeball
+item.manytweaks.colored_slimeball.pink.name=Pink Slimeball
+item.manytweaks.colored_slimeball.gray.name=Gray Slimeball
+item.manytweaks.colored_slimeball.silver.name=Light Gray Slimeball
+item.manytweaks.colored_slimeball.cyan.name=Cyan Slimeball
+item.manytweaks.colored_slimeball.purple.name=Purple Slimeball
+item.manytweaks.colored_slimeball.blue.name=Blue Slimeball
+item.manytweaks.colored_slimeball.brown.name=Brown Slimeball
+item.manytweaks.colored_slimeball.green.name=Green Slimeball
+item.manytweaks.colored_slimeball.red.name=Red Slimeball
+item.manytweaks.colored_slimeball.black.name=Black Slimeball

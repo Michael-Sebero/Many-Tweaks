@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "manytweaks",
+    "name": "Many Tweaks",
+    "description": "A collection of gameplay tweaks: hostile mobs hunt villagers, wild wolves are predators that roam in packs and smell blood, rescued villagers give discounts, zombies break glass, flaming projectiles start fires, slimes can be dyed and drop colored slimeballs, cats loaf and scare endermen, creepers set each other off, creative players walk through walls, baby mobs have proportional heads and grow gradually, banners stay visible at a distance, spawns can be kept away from water and screenshots are saved as lossless WebP. Every tweak can be turned off in the config.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "url": "https://github.com/Michael-Sebero/Many-Tweaks",
+    "authorList": ["michaelsebero"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
